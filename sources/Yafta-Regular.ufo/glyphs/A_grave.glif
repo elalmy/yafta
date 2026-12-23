@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Agrave" format="2">
+  <advance width="560"/>
+  <unicode hex="00C0"/>
+  <anchor x="280" y="963" name="top"/>
+  <anchor x="280" y="158" name="bottom"/>
+  <outline>
+    <component base="A"/>
+    <component base="gravecomb" xOffset="280" yOffset="742"/>
+  </outline>
+</glyph>

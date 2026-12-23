@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fullstop-ar" format="2">
+  <advance width="330"/>
+  <unicode hex="06D4"/>
+  <outline>
+    <contour>
+      <point x="245" y="2" type="line"/>
+      <point x="282" y="2"/>
+      <point x="321" y="32"/>
+      <point x="321" y="71" type="curve"/>
+      <point x="321" y="101"/>
+      <point x="295" y="122"/>
+      <point x="265" y="122" type="curve"/>
+      <point x="85" y="122" type="line"/>
+      <point x="48" y="122"/>
+      <point x="9" y="92"/>
+      <point x="9" y="53" type="curve"/>
+      <point x="9" y="23"/>
+      <point x="35" y="2"/>
+      <point x="65" y="2" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

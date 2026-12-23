@@ -1,0 +1,24 @@
+name: Build and test
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: ./build.sh
+      - uses: fonttools/setup-fontspector@main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Google Fonts checks
+        run: fontspector --profile googlefonts -l warn --ghmarkdown report.md fonts/ttf/*.ttf
+        continue-on-error: true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: yafta
+          path: |
+            fonts
+            report.md

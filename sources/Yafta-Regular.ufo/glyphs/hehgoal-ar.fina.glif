@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hehgoal-ar.fina" format="2">
+  <advance width="465"/>
+  <anchor x="215" y="517" name="top"/>
+  <anchor x="215" y="-34" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="475" y="122" type="line"/>
+      <point x="402" y="122" type="line"/>
+      <point x="403" y="144"/>
+      <point x="403" y="167"/>
+      <point x="403" y="189" type="curve"/>
+      <point x="403" y="250"/>
+      <point x="399" y="306"/>
+      <point x="392" y="366" type="curve"/>
+      <point x="387" y="405" type="line"/>
+      <point x="386" y="416"/>
+      <point x="385" y="436"/>
+      <point x="382" y="446" type="curve"/>
+      <point x="376" y="471"/>
+      <point x="352" y="485"/>
+      <point x="328" y="485" type="curve"/>
+      <point x="309" y="485"/>
+      <point x="269" y="472"/>
+      <point x="250" y="465" type="curve"/>
+      <point x="136" y="425"/>
+      <point x="28" y="337"/>
+      <point x="28" y="206" type="curve"/>
+      <point x="28" y="86"/>
+      <point x="133" y="2"/>
+      <point x="248" y="2" type="curve"/>
+      <point x="475" y="2" type="line"/>
+    </contour>
+    <contour>
+      <point x="213" y="122"/>
+      <point x="160" y="163"/>
+      <point x="160" y="224" type="curve"/>
+      <point x="160" y="286"/>
+      <point x="208" y="324"/>
+      <point x="260" y="347" type="curve"/>
+      <point x="267" y="287"/>
+      <point x="271" y="232"/>
+      <point x="271" y="172" type="curve"/>
+      <point x="271" y="155"/>
+      <point x="271" y="138"/>
+      <point x="271" y="122" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

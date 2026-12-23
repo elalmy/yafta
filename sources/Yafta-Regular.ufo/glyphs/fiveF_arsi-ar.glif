@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fiveFarsi-ar" format="2">
+  <advance width="560"/>
+  <unicode hex="06F5"/>
+  <outline>
+    <contour>
+      <point x="209" y="2"/>
+      <point x="244" y="18"/>
+      <point x="274" y="47" type="curve"/>
+      <point x="301" y="18"/>
+      <point x="332" y="2"/>
+      <point x="372" y="2" type="curve"/>
+      <point x="399" y="2"/>
+      <point x="425" y="9"/>
+      <point x="449" y="24" type="curve"/>
+      <point x="524" y="70"/>
+      <point x="534" y="169"/>
+      <point x="534" y="249" type="curve"/>
+      <point x="534" y="391"/>
+      <point x="476" y="530"/>
+      <point x="364" y="621" type="curve"/>
+      <point x="344" y="637"/>
+      <point x="317" y="660"/>
+      <point x="290" y="660" type="curve"/>
+      <point x="258" y="660"/>
+      <point x="229" y="636"/>
+      <point x="205" y="617" type="curve"/>
+      <point x="89" y="524"/>
+      <point x="26" y="380"/>
+      <point x="26" y="231" type="curve"/>
+      <point x="26" y="136"/>
+      <point x="44" y="2"/>
+      <point x="168" y="2" type="curve"/>
+    </contour>
+    <contour>
+      <point x="359" y="451"/>
+      <point x="402" y="343"/>
+      <point x="402" y="231" type="curve"/>
+      <point x="402" y="198"/>
+      <point x="401" y="154"/>
+      <point x="387" y="123" type="curve"/>
+      <point x="344" y="156"/>
+      <point x="354" y="230"/>
+      <point x="290" y="230" type="curve"/>
+      <point x="278" y="230"/>
+      <point x="266" y="227"/>
+      <point x="255" y="221" type="curve"/>
+      <point x="213" y="200"/>
+      <point x="214" y="156"/>
+      <point x="185" y="122" type="curve"/>
+      <point x="160" y="139"/>
+      <point x="158" y="220"/>
+      <point x="158" y="249" type="curve"/>
+      <point x="158" y="352"/>
+      <point x="195" y="454"/>
+      <point x="273" y="524" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

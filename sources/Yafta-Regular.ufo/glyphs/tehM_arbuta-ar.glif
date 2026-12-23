@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tehMarbuta-ar" format="2">
+  <advance width="435"/>
+  <unicode hex="0629"/>
+  <anchor x="195" y="706" name="top"/>
+  <anchor x="195" y="-34" name="bottom"/>
+  <outline>
+    <component base="heh-ar"/>
+    <component base="twodotshorizontalabove-ar" xOffset="195" yOffset="534"/>
+  </outline>
+</glyph>

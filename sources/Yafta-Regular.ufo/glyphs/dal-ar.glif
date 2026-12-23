@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dal-ar" format="2">
+  <advance width="430"/>
+  <unicode hex="062F"/>
+  <anchor x="190" y="532" name="top"/>
+  <anchor x="190" y="-34" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="212" y="2" type="line"/>
+      <point x="328" y="2"/>
+      <point x="404" y="110"/>
+      <point x="404" y="218" type="curve"/>
+      <point x="404" y="255"/>
+      <point x="395" y="288"/>
+      <point x="377" y="320" type="curve"/>
+      <point x="347" y="375"/>
+      <point x="295" y="417"/>
+      <point x="248" y="458" type="curve"/>
+      <point x="239" y="466"/>
+      <point x="222" y="482"/>
+      <point x="213" y="487" type="curve"/>
+      <point x="204" y="493"/>
+      <point x="193" y="496"/>
+      <point x="182" y="496" type="curve"/>
+      <point x="145" y="496"/>
+      <point x="106" y="466"/>
+      <point x="106" y="427" type="curve"/>
+      <point x="106" y="418"/>
+      <point x="109" y="408"/>
+      <point x="114" y="400" type="curve"/>
+      <point x="120" y="391"/>
+      <point x="140" y="375"/>
+      <point x="150" y="367" type="curve"/>
+      <point x="197" y="326"/>
+      <point x="272" y="269"/>
+      <point x="272" y="201" type="curve"/>
+      <point x="272" y="179"/>
+      <point x="260" y="122"/>
+      <point x="232" y="122" type="curve"/>
+      <point x="72" y="122" type="line"/>
+      <point x="35" y="122"/>
+      <point x="-4" y="92"/>
+      <point x="-4" y="53" type="curve"/>
+      <point x="-4" y="23"/>
+      <point x="22" y="2"/>
+      <point x="52" y="2" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

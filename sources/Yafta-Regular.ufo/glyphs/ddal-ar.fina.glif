@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ddal-ar.fina" format="2">
+  <advance width="440"/>
+  <anchor x="180" y="860" name="top"/>
+  <anchor x="180" y="-34" name="bottom"/>
+  <outline>
+    <component base="dal-ar.fina"/>
+    <component base="tahabove-ar" xOffset="180" yOffset="542"/>
+  </outline>
+</glyph>

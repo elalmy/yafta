@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alefWasla-ar" format="2">
+  <advance width="235"/>
+  <unicode hex="0671"/>
+  <anchor x="112" y="892" name="top"/>
+  <anchor x="112" y="-34" name="bottom"/>
+  <outline>
+    <component base="alefShort-ar"/>
+    <component base="wasla-ar" xOffset="112" yOffset="686"/>
+  </outline>
+</glyph>

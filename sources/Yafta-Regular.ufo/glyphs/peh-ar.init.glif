@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="peh-ar.init" format="2">
+  <advance width="265"/>
+  <anchor x="140" y="431" name="top"/>
+  <anchor x="140" y="-330" name="bottom"/>
+  <outline>
+    <component base="behDotless-ar.init"/>
+    <component base="threedotsdownbelow-ar" xOffset="140" yOffset="-34"/>
+  </outline>
+</glyph>

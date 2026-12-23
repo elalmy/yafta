@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zain-ar" format="2">
+  <advance width="335"/>
+  <unicode hex="0632"/>
+  <anchor x="215" y="539" name="top"/>
+  <anchor x="215" y="-207" name="bottom"/>
+  <outline>
+    <component base="reh-ar"/>
+    <component base="dotabove-ar" xOffset="215" yOffset="386"/>
+  </outline>
+</glyph>

@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alefShort-ar" format="2">
+  <advance width="235"/>
+  <anchor x="112" y="686" name="top"/>
+  <anchor x="112" y="-34" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="66" y="297" type="line"/>
+      <point x="70" y="231"/>
+      <point x="75" y="165"/>
+      <point x="75" y="99" type="curve"/>
+      <point x="75" y="84"/>
+      <point x="74" y="68"/>
+      <point x="74" y="53" type="curve"/>
+      <point x="74" y="23"/>
+      <point x="100" y="2"/>
+      <point x="130" y="2" type="curve"/>
+      <point x="163" y="2"/>
+      <point x="197" y="25"/>
+      <point x="204" y="58" type="curve"/>
+      <point x="207" y="70"/>
+      <point x="206" y="99"/>
+      <point x="206" y="112" type="curve"/>
+      <point x="206" y="177"/>
+      <point x="186" y="586"/>
+      <point x="168" y="621" type="curve"/>
+      <point x="159" y="640"/>
+      <point x="139" y="650"/>
+      <point x="118" y="650" type="curve"/>
+      <point x="81" y="650"/>
+      <point x="42" y="620"/>
+      <point x="42" y="581" type="curve"/>
+      <point x="42" y="573"/>
+      <point x="45" y="560"/>
+      <point x="46" y="551" type="curve"/>
+      <point x="48" y="535"/>
+      <point x="50" y="520"/>
+      <point x="51" y="504" type="curve"/>
+      <point x="56" y="452"/>
+      <point x="60" y="400"/>
+      <point x="63" y="348" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yeh-ar" format="2">
+  <advance width="610"/>
+  <unicode hex="064A"/>
+  <anchor x="300" y="475" name="top"/>
+  <anchor x="300" y="-430" name="bottom"/>
+  <outline>
+    <component base="alefMaksura-ar"/>
+    <component base="twodotshorizontalbelow-ar" xOffset="300" yOffset="-246"/>
+  </outline>
+</glyph>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jeh-ar.fina" format="2">
+  <advance width="350"/>
+  <anchor x="215" y="667" name="top"/>
+  <anchor x="215" y="-207" name="bottom"/>
+  <outline>
+    <component base="reh-ar.fina"/>
+    <component base="threedotsupabove-ar" xOffset="215" yOffset="381"/>
+  </outline>
+</glyph>

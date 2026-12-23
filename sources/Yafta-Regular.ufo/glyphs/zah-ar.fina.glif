@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zah-ar.fina" format="2">
+  <advance width="670"/>
+  <anchor x="472" y="611" name="top"/>
+  <anchor x="400" y="-34" name="bottom"/>
+  <outline>
+    <component base="tah-ar.fina"/>
+    <component base="dotabove-ar" xOffset="400" yOffset="458"/>
+  </outline>
+</glyph>

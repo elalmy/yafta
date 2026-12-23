@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tahabove-ar" format="2">
+  <unicode hex="0615"/>
+  <anchor x="0" y="0" name="_top"/>
+  <anchor x="0" y="318" name="top"/>
+  <outline>
+    <contour>
+      <point x="-24" y="255" type="line"/>
+      <point x="-25" y="271"/>
+      <point x="-40" y="282"/>
+      <point x="-56" y="282" type="curve"/>
+      <point x="-79" y="282"/>
+      <point x="-101" y="265"/>
+      <point x="-100" y="241" type="curve"/>
+      <point x="-93" y="70" type="line"/>
+      <point x="-107" y="64"/>
+      <point x="-122" y="51"/>
+      <point x="-122" y="35" type="curve"/>
+      <point x="-122" y="16"/>
+      <point x="-108" y="4"/>
+      <point x="-90" y="4" type="curve"/>
+      <point x="34" y="4" type="line"/>
+      <point x="81" y="4"/>
+      <point x="130" y="40"/>
+      <point x="130" y="90" type="curve"/>
+      <point x="130" y="130"/>
+      <point x="102" y="168"/>
+      <point x="59" y="168" type="curve"/>
+      <point x="29" y="168"/>
+      <point x="4" y="158"/>
+      <point x="-20" y="141" type="curve"/>
+    </contour>
+    <contour>
+      <point x="53" y="93"/>
+      <point x="57" y="84"/>
+      <point x="52" y="75" type="curve"/>
+      <point x="49" y="73"/>
+      <point x="49" y="72"/>
+      <point x="45" y="72" type="curve"/>
+      <point x="5" y="72" type="line"/>
+      <point x="16" y="85"/>
+      <point x="29" y="98"/>
+      <point x="46" y="100" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

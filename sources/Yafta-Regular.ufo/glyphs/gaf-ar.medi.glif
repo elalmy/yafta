@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gaf-ar.medi" format="2">
+  <advance width="500"/>
+  <anchor x="270" y="896" name="top"/>
+  <anchor x="270" y="-34" name="bottom"/>
+  <outline>
+    <component base="keheh-ar.medi"/>
+    <component base="gafsarkashabove-ar" xOffset="288" yOffset="680"/>
+  </outline>
+</glyph>

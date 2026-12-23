@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dad-ar" format="2">
+  <advance width="1000"/>
+  <unicode hex="0636"/>
+  <anchor x="690" y="611" name="top"/>
+  <anchor x="690" y="-34" name="bottom"/>
+  <outline>
+    <component base="sad-ar"/>
+    <component base="dotabove-ar" xOffset="690" yOffset="458"/>
+  </outline>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alefMadda-ar" format="2">
+  <advance width="235"/>
+  <unicode hex="0622"/>
+  <anchor x="112" y="855" name="top"/>
+  <anchor x="112" y="-34" name="bottom"/>
+  <outline>
+    <component base="alefShort-ar"/>
+    <component base="madda-ar" xOffset="112" yOffset="686"/>
+  </outline>
+</glyph>

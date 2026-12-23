@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ghain-ar.init" format="2">
+  <advance width="515"/>
+  <anchor x="260" y="683" name="top"/>
+  <anchor x="260" y="-34" name="bottom"/>
+  <outline>
+    <component base="ain-ar.init"/>
+    <component base="dotabove-ar" xOffset="260" yOffset="530"/>
+  </outline>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kaf-ar" format="2">
+  <advance width="690"/>
+  <unicode hex="0643"/>
+  <anchor x="272" y="535" name="top"/>
+  <anchor x="330" y="-34" name="bottom"/>
+  <outline>
+    <component base="kafbody-ar"/>
+    <component base="kafmark-ar"/>
+  </outline>
+</glyph>

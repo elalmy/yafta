@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tteh-ar" format="2">
+  <advance width="705"/>
+  <unicode hex="0679"/>
+  <anchor x="340" y="476" name="top"/>
+  <anchor x="340" y="-34" name="bottom"/>
+  <outline>
+    <component base="behDotless-ar"/>
+    <component base="tahabove-ar" xOffset="340" yOffset="158"/>
+  </outline>
+</glyph>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yehFarsi-ar" format="2">
+  <advance width="610"/>
+  <unicode hex="06CC"/>
+  <anchor x="300" y="475" name="top"/>
+  <anchor x="300" y="-246" name="bottom"/>
+  <outline>
+    <component base="alefMaksura-ar"/>
+  </outline>
+</glyph>

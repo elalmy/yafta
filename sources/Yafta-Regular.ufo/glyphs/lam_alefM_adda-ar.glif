@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lam_alefMadda-ar" format="2">
+  <advance width="645"/>
+  <anchor x="530" y="831" name="top_1"/>
+  <anchor x="470" y="-34" name="bottom_1"/>
+  <anchor x="110" y="840" name="top_2"/>
+  <anchor x="170" y="-34" name="bottom_2"/>
+  <anchor x="310" y="0" name="caret_1"/>
+  <outline>
+    <component base="lam_alefShort-ar"/>
+    <component base="madda-ar" xOffset="115" yOffset="671"/>
+  </outline>
+</glyph>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kehehThreedotsabove-ar.medi" format="2">
+  <advance width="500"/>
+  <anchor x="270" y="1094" name="top"/>
+  <anchor x="270" y="-34" name="bottom"/>
+  <outline>
+    <component base="keheh-ar.medi"/>
+    <component base="threedotsupabove-ar" xOffset="310" yOffset="808"/>
+  </outline>
+</glyph>

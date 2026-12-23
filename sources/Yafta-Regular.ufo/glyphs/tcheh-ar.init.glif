@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcheh-ar.init" format="2">
+  <advance width="545"/>
+  <anchor x="262" y="504" name="top"/>
+  <anchor x="262" y="-330" name="bottom"/>
+  <outline>
+    <component base="hah-ar.init"/>
+    <component base="threedotsdownbelow-ar" xOffset="262" yOffset="-34"/>
+  </outline>
+</glyph>

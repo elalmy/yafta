@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="endash" format="2">
+  <advance width="540"/>
+  <unicode hex="2013"/>
+  <outline>
+    <contour>
+      <point x="440" y="230" type="line"/>
+      <point x="477" y="230"/>
+      <point x="516" y="260"/>
+      <point x="516" y="299" type="curve"/>
+      <point x="516" y="329"/>
+      <point x="490" y="350"/>
+      <point x="460" y="350" type="curve"/>
+      <point x="100" y="350" type="line"/>
+      <point x="63" y="350"/>
+      <point x="24" y="320"/>
+      <point x="24" y="281" type="curve"/>
+      <point x="24" y="251"/>
+      <point x="50" y="230"/>
+      <point x="80" y="230" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

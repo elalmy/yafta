@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="thorn" format="2">
+  <advance width="480"/>
+  <unicode hex="00FE"/>
+  <outline>
+    <contour>
+      <point x="166" y="709" type="line"/>
+      <point x="166" y="739"/>
+      <point x="140" y="760"/>
+      <point x="110" y="760" type="curve"/>
+      <point x="73" y="760"/>
+      <point x="34" y="730"/>
+      <point x="34" y="691" type="curve"/>
+      <point x="34" y="-174" type="line"/>
+      <point x="34" y="-204"/>
+      <point x="60" y="-225"/>
+      <point x="90" y="-225" type="curve"/>
+      <point x="127" y="-225"/>
+      <point x="166" y="-195"/>
+      <point x="166" y="-156" type="curve"/>
+      <point x="166" y="14" type="line"/>
+      <point x="189" y="6"/>
+      <point x="213" y="2"/>
+      <point x="238" y="2" type="curve"/>
+      <point x="373" y="2"/>
+      <point x="464" y="126"/>
+      <point x="464" y="254" type="curve"/>
+      <point x="464" y="372"/>
+      <point x="388" y="488"/>
+      <point x="260" y="488" type="curve"/>
+      <point x="226" y="488"/>
+      <point x="197" y="481"/>
+      <point x="166" y="469" type="curve"/>
+    </contour>
+    <contour>
+      <point x="166" y="329" type="line"/>
+      <point x="183" y="353"/>
+      <point x="209" y="368"/>
+      <point x="239" y="368" type="curve"/>
+      <point x="302" y="368"/>
+      <point x="332" y="290"/>
+      <point x="332" y="236" type="curve"/>
+      <point x="332" y="195"/>
+      <point x="311" y="122"/>
+      <point x="259" y="122" type="curve"/>
+      <point x="219" y="122"/>
+      <point x="186" y="143"/>
+      <point x="166" y="176" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

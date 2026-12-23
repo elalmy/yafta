@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="theh-ar" format="2">
+  <advance width="705"/>
+  <unicode hex="062B"/>
+  <anchor x="340" y="444" name="top"/>
+  <anchor x="340" y="-34" name="bottom"/>
+  <outline>
+    <component base="behDotless-ar"/>
+    <component base="threedotsupabove-ar" xOffset="340" yOffset="158"/>
+  </outline>
+</glyph>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotbelow-ar" format="2">
+  <anchor x="0" y="0" name="_bottom"/>
+  <anchor x="0" y="-156" name="bottom"/>
+  <outline>
+    <component base="dotabove-ar" yOffset="-117"/>
+  </outline>
+</glyph>

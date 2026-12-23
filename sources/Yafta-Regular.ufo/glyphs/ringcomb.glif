@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ringcomb" format="2">
+  <unicode hex="030A"/>
+  <anchor x="0" y="0" name="_top"/>
+  <anchor x="0" y="220" name="top"/>
+  <outline>
+    <contour>
+      <point x="48" y="6"/>
+      <point x="98" y="47"/>
+      <point x="98" y="103" type="curve"/>
+      <point x="98" y="153"/>
+      <point x="55" y="190"/>
+      <point x="6" y="190" type="curve"/>
+      <point x="-48" y="190"/>
+      <point x="-98" y="149"/>
+      <point x="-98" y="93" type="curve"/>
+      <point x="-98" y="43"/>
+      <point x="-55" y="6"/>
+      <point x="-6" y="6" type="curve"/>
+    </contour>
+    <contour>
+      <point x="8" y="122"/>
+      <point x="22" y="109"/>
+      <point x="22" y="95" type="curve"/>
+      <point x="22" y="85"/>
+      <point x="18" y="74"/>
+      <point x="6" y="74" type="curve"/>
+      <point x="-8" y="74"/>
+      <point x="-22" y="87"/>
+      <point x="-22" y="101" type="curve"/>
+      <point x="-22" y="111"/>
+      <point x="-18" y="122"/>
+      <point x="-6" y="122" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

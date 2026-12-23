@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="beh-ar.fina" format="2">
+  <advance width="705"/>
+  <anchor x="335" y="431" name="top"/>
+  <anchor x="335" y="-190" name="bottom"/>
+  <outline>
+    <component base="behDotless-ar.fina"/>
+    <component base="dotbelow-ar" xOffset="335" yOffset="-34"/>
+  </outline>
+</glyph>

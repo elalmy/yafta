@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alefHamzabelow-ar" format="2">
+  <advance width="235"/>
+  <unicode hex="0625"/>
+  <anchor x="105" y="816" name="top"/>
+  <anchor x="105" y="-309" name="bottom"/>
+  <outline>
+    <component base="alef-ar"/>
+    <component base="hamzabelow-ar" xOffset="105" yOffset="-34"/>
+  </outline>
+</glyph>

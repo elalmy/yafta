@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sheen-ar" format="2">
+  <advance width="985"/>
+  <unicode hex="0634"/>
+  <anchor x="640" y="682" name="top"/>
+  <anchor x="640" y="-34" name="bottom"/>
+  <outline>
+    <component base="seen-ar"/>
+    <component base="threedotsupabove-ar" xOffset="640" yOffset="396"/>
+  </outline>
+</glyph>

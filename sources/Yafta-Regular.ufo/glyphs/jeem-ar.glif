@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jeem-ar" format="2">
+  <advance width="555"/>
+  <unicode hex="062C"/>
+  <anchor x="265" y="516" name="top"/>
+  <anchor x="265" y="-341" name="bottom"/>
+  <outline>
+    <component base="hah-ar"/>
+    <component base="dotcenter-ar" xOffset="312" yOffset="-18"/>
+  </outline>
+</glyph>

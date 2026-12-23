@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="P" format="2">
+  <advance width="490"/>
+  <unicode hex="0050"/>
+  <anchor x="235" y="742" name="top"/>
+  <anchor x="105" y="-12" name="bottom"/>
+  <anchor x="105" y="32" name="cedilla"/>
+  <outline>
+    <contour>
+      <point x="127" y="2"/>
+      <point x="166" y="32"/>
+      <point x="166" y="71" type="curve"/>
+      <point x="166" y="230" type="line"/>
+      <point x="225" y="230" type="line"/>
+      <point x="360" y="230"/>
+      <point x="471" y="344"/>
+      <point x="471" y="479" type="curve"/>
+      <point x="471" y="606"/>
+      <point x="375" y="715"/>
+      <point x="245" y="715" type="curve"/>
+      <point x="110" y="715" type="line"/>
+      <point x="73" y="715"/>
+      <point x="34" y="685"/>
+      <point x="34" y="646" type="curve"/>
+      <point x="34" y="53" type="line"/>
+      <point x="34" y="23"/>
+      <point x="60" y="2"/>
+      <point x="90" y="2" type="curve"/>
+    </contour>
+    <contour>
+      <point x="166" y="595" type="line"/>
+      <point x="225" y="595" type="line"/>
+      <point x="294" y="595"/>
+      <point x="339" y="525"/>
+      <point x="339" y="461" type="curve"/>
+      <point x="339" y="407"/>
+      <point x="305" y="350"/>
+      <point x="245" y="350" type="curve"/>
+      <point x="166" y="350" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kaf-ar.fina" format="2">
+  <advance width="705"/>
+  <anchor x="272" y="535" name="top"/>
+  <anchor x="330" y="-34" name="bottom"/>
+  <outline>
+    <component base="kafbody-ar.fina"/>
+    <component base="kafmark-ar"/>
+  </outline>
+</glyph>

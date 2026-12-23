@@ -1,0 +1,7 @@
+fonttools>=4.67
+brotli
+fontmake>=3.12
+ufoLib2>=0.19
+glyphsLib
+shapely>=2.1
+numpy

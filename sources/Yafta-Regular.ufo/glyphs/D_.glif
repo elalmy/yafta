@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="D" format="2">
+  <advance width="560"/>
+  <unicode hex="0044"/>
+  <anchor x="250" y="742" name="top"/>
+  <anchor x="286" y="-10" name="bottom"/>
+  <anchor x="286" y="32" name="cedilla"/>
+  <outline>
+    <contour>
+      <point x="205" y="2" type="line"/>
+      <point x="403" y="2"/>
+      <point x="538" y="183"/>
+      <point x="538" y="371" type="curve"/>
+      <point x="538" y="548"/>
+      <point x="413" y="715"/>
+      <point x="225" y="715" type="curve"/>
+      <point x="110" y="715" type="line"/>
+      <point x="73" y="715"/>
+      <point x="34" y="685"/>
+      <point x="34" y="646" type="curve"/>
+      <point x="34" y="53" type="line"/>
+      <point x="34" y="23"/>
+      <point x="60" y="2"/>
+      <point x="90" y="2" type="curve"/>
+    </contour>
+    <contour>
+      <point x="166" y="595" type="line"/>
+      <point x="205" y="595" type="line"/>
+      <point x="330" y="595"/>
+      <point x="406" y="468"/>
+      <point x="406" y="353" type="curve"/>
+      <point x="406" y="248"/>
+      <point x="344" y="122"/>
+      <point x="225" y="122" type="curve"/>
+      <point x="166" y="122" type="line"/>
+    </contour>
+  </outline>
+</glyph>

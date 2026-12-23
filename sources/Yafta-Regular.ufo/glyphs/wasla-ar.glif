@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wasla-ar" format="2">
+  <anchor x="0" y="0" name="_top"/>
+  <anchor x="0" y="206" name="top"/>
+  <outline>
+    <contour>
+      <point x="126" y="8"/>
+      <point x="150" y="24"/>
+      <point x="150" y="45" type="curve"/>
+      <point x="150" y="64"/>
+      <point x="136" y="76"/>
+      <point x="118" y="76" type="curve"/>
+      <point x="113" y="76"/>
+      <point x="109" y="76"/>
+      <point x="104" y="76" type="curve"/>
+      <point x="106" y="84"/>
+      <point x="108" y="92"/>
+      <point x="108" y="99" type="curve"/>
+      <point x="108" y="141"/>
+      <point x="73" y="170"/>
+      <point x="33" y="170" type="curve"/>
+      <point x="-19" y="170"/>
+      <point x="-55" y="128"/>
+      <point x="-51" y="76" type="curve"/>
+      <point x="-102" y="76" type="line"/>
+      <point x="-122" y="76"/>
+      <point x="-146" y="60"/>
+      <point x="-146" y="39" type="curve"/>
+      <point x="-146" y="20"/>
+      <point x="-132" y="8"/>
+      <point x="-114" y="8" type="curve"/>
+      <point x="106" y="8" type="line"/>
+    </contour>
+    <contour>
+      <point x="29" y="98"/>
+      <point x="28" y="99"/>
+      <point x="32" y="94" type="curve"/>
+      <point x="33" y="87"/>
+      <point x="32" y="84"/>
+      <point x="28" y="78" type="curve"/>
+      <point x="24" y="86"/>
+      <point x="23" y="92"/>
+      <point x="24" y="101" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

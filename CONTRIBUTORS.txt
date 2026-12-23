@@ -1,0 +1,4 @@
+# People who have contributed to this project.
+#
+# Name <email address>
+Ahmed Abdelhamed <info@ahmed-abdelhamed.com>
